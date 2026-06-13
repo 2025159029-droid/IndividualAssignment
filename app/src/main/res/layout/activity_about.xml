@@ -118,7 +118,7 @@
             android:id="@+id/txtGithubLink"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="https://github.com/2025159029-droid/IndividualAssignment.git"
+            android:text="https://github.com/2025159029-droid/IndividualAssignment"
             android:textSize="15sp"
             android:textColor="#1976D2"
             android:textStyle="bold"

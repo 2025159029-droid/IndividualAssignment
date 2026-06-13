@@ -15,7 +15,7 @@ public class AboutActivity extends AppCompatActivity {
     Button btnGithub;
     TextView txtGithubLink;
 
-    String githubUrl = "https://github.com/2025159029-droid/IndividualAssignment_Alec_5B";
+    String githubUrl = "https://github.com/2025159029-droid/IndividualAssignment";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
