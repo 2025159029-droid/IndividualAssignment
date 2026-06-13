@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBackAbout"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_media_previous"
+            android:background="@android:color/transparent" />
+
+        <ImageView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:src="@drawable/billwise_logo"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BillWise"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Calculator"
+            android:textSize="16sp"
+            android:textColor="#6B7280"
+            android:gravity="center"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APP INFORMATION"
+            android:textStyle="bold"
+            android:textColor="#26C6DA"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BillWise is a mobile application used to estimate monthly electricity bills. The app calculates total charges based on electricity unit used, applies rebate percentage, and saves the bill record using local SQLite database."
+            android:textSize="16sp"
+            android:textColor="#111827"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STUDENT INFORMATION"
+            android:textStyle="bold"
+            android:textColor="#26C6DA"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <ImageView
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/student_photo"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name: Alec\nStudent ID: 2025159029\nCourse Code: ICT602\nCourse Name: Mobile Technology"
+            android:textSize="16sp"
+            android:textColor="#111827"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOW TO USE"
+            android:textStyle="bold"
+            android:textColor="#26C6DA"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Press Start Calculation from the home page.\n2. Press the + button to add a new bill record.\n3. Select the billing month.\n4. Enter electricity units from 1 to 1000 kWh.\n5. Select rebate percentage from 0% to 5%.\n6. Press Calculate to view the result.\n7. Press Save to History to store the record.\n8. Tap a saved record to view details, edit, or delete it."
+            android:textSize="16sp"
+            android:textColor="#6B7280"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APPLICATION WEBSITE"
+            android:textStyle="bold"
+            android:textColor="#26C6DA"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/txtGithubLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/2025159029-droid/IndividualAssignment_Alec_5B"
+            android:textSize="15sp"
+            android:textColor="#1976D2"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp" />
+
+        <Button
+            android:id="@+id/btnGithub"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Open GitHub Page"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="COPYRIGHT"
+            android:textStyle="bold"
+            android:textColor="#26C6DA"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Copyright © 2026 Alec. All rights reserved."
+            android:textSize="15sp"
+            android:textColor="#111827"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>

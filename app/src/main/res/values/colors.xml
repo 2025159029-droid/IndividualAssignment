@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="backgroundColor">#FFFFFF</color>
+    <color name="cardColor">#FFFFFF</color>
+    <color name="titleColor">#111827</color>
+    <color name="textColor">#6B7280</color>
+    <color name="accentColor">#26C6DA</color>
+    <color name="successColor">#4ADE80</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

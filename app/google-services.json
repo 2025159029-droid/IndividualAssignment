@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "479425841659",
+    "project_id": "individualassignment-alec5b",
+    "storage_bucket": "individualassignment-alec5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479425841659:android:ae778747c928c8a1ca635e",
+        "android_client_info": {
+          "package_name": "com.example.individualassignment_alec5b"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD4HCyzEeLh4ESH79p7CTI8GZLK2eR95I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
